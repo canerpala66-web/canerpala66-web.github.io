@@ -1,4 +1,4 @@
-# Patnos Gizemleri — site dosyaları
+# Anadolu Anatomisinde Bilinmezlikler — site dosyaları
 
 Bu klasör sitenin tamamıdır. Kurulum, veritabanı ya da program gerekmez. Dosyalar olduğu gibi GitHub Pages'e ya da Vercel'e yüklenir.
 
@@ -54,4 +54,4 @@ Site sadece sonuçları gösterir. Kitap taramaları, PDF'ler, notlar ve harita 
 ## Notlar
 
 - Arazi haritası OpenTopoMap ve OpenStreetMap'ten gelir; ücretsizdir, alt köşedeki atıf yazısı kalmalıdır.
-- Site adını değiştirmek istersen her `.html` dosyasında "Patnos Gizemleri" yazan yerleri değiştir (GitHub'da her dosyada düzenle, ya da bilgisayarda bir metin editörüyle "tümünü değiştir").
+- Site adını değiştirmek istersen her `.html` dosyasında "Anadolu Anatomisinde Bilinmezlikler" yazan yerleri değiştir (GitHub'da her dosyada düzenle, ya da bilgisayarda bir metin editörüyle "tümünü değiştir").
