@@ -11,6 +11,7 @@ Bu klasör sitenin tamamıdır. Kurulum, veritabanı ya da program gerekmez. Dos
 | `arastirmalar/zeylan-dokuz-koy.html` | Dosya 1: 1930 harekât emrindeki dokuz köy, arazi haritasıyla |
 | `arastirmalar/kafir-dervis.html` | Dosya 3: "Kafir Derviş" kimdi? Daraltılmış ama çözülmemiş soru |
 | `arastirmalar/fatin-bey.html` | Dosya 4: Doktor Yüzbaşı Fatin Bey (1930, Malazgirt) |
+| `arastirmalar/asur-yazitlari.html` | Dosya 5: Arzaşkun nerede? Asur ve Urartu yazıtlarında Süphan çevresi |
 | `arastirmalar/sablon.html` | Yeni bir araştırma yazısı için boş şablon |
 | `assets/zeylan-veri.js` | Dokuz köyün verisi (adlar, koordinatlar, kanıtlar). Harita ve tablolar buradan çizilir |
 | `assets/site.css` | Tüm sitenin görünümü (renkler, yazı tipi) |
