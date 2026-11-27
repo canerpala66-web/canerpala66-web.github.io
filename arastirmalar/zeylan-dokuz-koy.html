@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeylan halkasındaki dokuz köy · Patnos Gizemleri</title>
+<meta name="description" content="2 Temmuz 1930 harekât emrinde Patnos çevresinde sayılan dokuz köyün bugünkü adları, Kürtçe adları ve yerleri.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="var(--route)" stroke-width="2.5" stroke-dasharray="4 3"/><rect x="11" y="11" width="8" height="8" fill="var(--brown)" transform="rotate(45 15 15)"/></svg>Patnos Gizemleri</a>
+  <nav class="nav" aria-label="Ana menü">
+    <a href="../index.html">Ana sayfa</a>
+    <a href="../index.html#dosyalar">Araştırmalar</a>
+    <a href="../hakkinda.html">Hakkında</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="band" style="padding-bottom:20px"><div class="wrap">
+  <p class="small" style="margin-bottom:8px">Dosya 1 · 27 Kasım 2026 · <span class="tag k">Çözüldü</span></p>
+  <h1>1930 harekât emrindeki dokuz köy, bugünkü haritada</h1>
+  <p class="lead">Ordunun 2 Temmuz 1930 tarihli harekât emri, Patnos çevresinde "eşkıyaya katılmış" sayılan alanı dokuz köy adıyla çiziyordu. Bu köylerin dördünün bugün nerede olduğu bilinmiyordu. Dokuzunun da bugünkü yerini, Türkçe ve Kürtçe adlarını tespit ettik. Belgedeki sıranın Patnos'u saat yönünde çevreleyen bir halka olduğu da ortaya çıktı.</p>
+  <ul class="facts">
+    <li><b>9 / 9</b><span>köy bugünkü yerine eşleşti</span></li>
+    <li><b class="k">6</b><span>kayıtlarla kesin</span></li>
+    <li><b class="g">3</b><span>ad ve konum kanıtıyla güçlü</span></li>
+  </ul>
+</div></section>
+
+<section class="band" style="padding-top:10px" id="harita"><div class="wrap mapgrid">
+  <div class="sheet">
+    <div class="tabs" role="group" aria-label="Harita görünümü">
+      <button type="button" id="b-live" aria-pressed="true">Arazi haritası</button>
+      <button type="button" id="b-svg" aria-pressed="false">Pafta</button>
+    </div>
+    <div id="live" aria-label="Dokuz köyün arazi haritası"></div>
+    <svg id="map" viewBox="0 0 820 630" role="img" aria-labelledby="mt" hidden><title id="mt">Patnos çevresindeki dokuz köy ve belgedeki sıraya göre çizilen halka</title></svg>
+    <p class="mapnote" id="mapnote">Haritayı yakınlaştırıp gezdirebilirsin. Sağ üstteki düğmeyle arazi ve sokak haritası arasında geçiş yapılır.</p>
+  </div>
+  <aside class="legend">
+    <h3>Lejant</h3>
+    <div class="key">
+      <svg width="28" height="14" aria-hidden="true"><line x1="2" y1="7" x2="26" y2="7" stroke="var(--route)" stroke-width="3" stroke-dasharray="6 4"/></svg><span>Belgedeki sıraya göre halka (1→9)</span>
+      <svg width="28" height="20" aria-hidden="true"><circle cx="14" cy="10" r="7" fill="var(--ink)"/></svg><span>Kesin: kayıtla doğrulandı</span>
+      <svg width="28" height="20" aria-hidden="true"><circle cx="14" cy="10" r="6.5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/></svg><span>Güçlü: ad ve konumla eşleşti</span>
+      <svg width="28" height="20" aria-hidden="true"><circle cx="14" cy="10" r="9" fill="none" stroke="var(--soft)" stroke-dasharray="2 3"/></svg><span>Konum yaklaşık</span>
+    </div>
+    <p class="small">Bir köye ya da tablodaki satıra dokunarak ikisini birlikte vurgulayabilirsin.</p>
+    <table class="stack" id="tbl">
+      <thead><tr><th>Sıra</th><th>Bugünkü ad</th><th>1930 belgesi</th><th>Kürtçe</th><th>Güven</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </aside>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<nav class="toc" aria-label="Bölümler">
+  <a href="#kaynak">Kaynak belge</a><a href="#yontem">Yöntem</a><a href="#tablo">Sonuç tablosu</a><a href="#kanitlar">Köy köy kanıtlar</a><a href="#acik">Açık noktalar</a><a href="#kaynakca">Kaynakça</a>
+</nav>
+<div class="article">
+
+<h2 id="kaynak">Kaynak belge</h2>
+<p>Belge, Reşat Hallı'nın Genelkurmay Harp Tarihi Başkanlığı yayını <i>Türkiye Cumhuriyetinde Ayaklanmalar (1924-1938)</i> kitabında aktarılır (Ankara, 1972; Zeylan Ayaklanması bölümü, kitap s. 296, kullanılan PDF s. 310). Emir, kitapta "Kroki 32" ile gösterilir; bu kroki kullandığımız taramada yok.</p>
+<p>Emrin ilgili cümlesi:</p>
+<blockquote>"Patnos bölgesinde: Eşkıya Körhüseyin ve Eminpaşaoğulları idaresinde 350-400 kişi olup Sofu Mustafa-Kani-Yukarı Romik-Çakırbey-Gürgüre-Haçlı-Koru-Harabe Kürk-Çavuş köyleri ile çevrili olan saha dahilinde bulunmaktadır. Bu köyler ve bu saha dahilindeki bütün köyler eşkıyaya katılmışlardır."</blockquote>
+<p>İngilizce Vikipedi'nin <a href="https://en.wikipedia.org/wiki/Zilan_massacre">Zilan katliamı maddesi</a> aynı dokuz köyü sayar, ama bugünkü yerlerini vermez.</p>
+
+<h2 id="yontem">Yöntem</h2>
+<ol>
+  <li><b>Bilinen köyleri yerleştirdik.</b> Çavuş, Koru, Haçlı, Çakırbey ve Gürgüre, 1925-1928 kayıtlarındaki eski adlarıyla bugünkü köylere eşleşti.</li>
+  <li><b>Sıralama hipotezini kurduk.</b> Bu beş köy, belgedeki sırayla Patnos'u saat yönünde dolaşıyordu: kuzeydoğu, güneydoğu, güneybatı, batı, kuzeybatı. Buradan Harabe Kürk'ün batıda, Sofu Mustafa, Kani ve Yukarı Romik'in kuzeyde olması gerektiğini öngördük.</li>
+  <li><b>Adayları adlarla test ettik.</b> Nişanyan Yer Adları'ndaki 1925-1928 kayıtlarını, köylerin Kürtçe adlarını ve Osmanlı yazısındaki okuma hatası olasılıklarını karşılaştırdık.</li>
+  <li><b>Adayları konumla test ettik.</b> Her adayın koordinatının öngörülen yaya uyup uymadığına baktık.</li>
+  <li><b>Alternatif hipotezi eledik.</b> Sofu Mustafa'nın güneydoğudaki boşlukta, Pirömer ve Uzunca çevresinde olabileceği önerisini sınadık. İki köy de o tarihte başka adlar taşıdığı için (Pirömer 1901'den, Uzunca 1928'den beri aynı adla) bu ihtimal zayıfladı.</li>
+  <li><b>Resmi kayıt ve yerel tanıklıkla doğruladık.</b> Sofu Mustafa, Ağrı İl Özel İdaresi'nin 2010 faaliyet raporunda bir mezra olarak bulundu; Kanîspî'nin yeri yerel tanıklıkla teyit edildi.</li>
+</ol>
+</div>
+
+<h2 id="tablo" style="margin-top:44px">Sonuç tablosu</h2>
+<p class="soft">Sıra, 1930 belgesindeki sıradır; Patnos'u kuzeybatıdan başlayıp saat yönünde dolaşır.</p>
+<table class="stack" id="full">
+  <thead><tr><th>Sıra</th><th>1930 belgesindeki ad</th><th>Bugünkü Türkçe ad</th><th>Kürtçe ad</th><th>Patnos'a göre</th><th>Güven</th><th>Haritada</th></tr></thead>
+  <tbody></tbody>
+</table>
+
+<div class="article">
+<h2 id="kanitlar">Köy köy kanıtlar</h2>
+<div id="ev"></div>
+
+<h2 id="acik">Açık noktalar ve çekinceler</h2>
+<ul>
+  <li><b>Kani eşleştirmesi bir çıkarımdır.</b> "Kani" adının Kanîspî'yi kastettiğini doğrudan gösteren bir belge henüz yok. 1928 tarihli <i>Son Teşkilât-ı Mülkiyede Köylerimizin Adları</i> kitabının Patnos nahiyesi sayfası bunu kesinleştirebilir.</li>
+  <li><b>Bazı koordinatlar yaklaşıktır.</b> Yürekveren ve Sofumustafa mezrasının kesin koordinatları bulunamadı; konumları Gökoğlu'na göre verilen uzaklıklardan hesaplandı. Yüncüler için kaynaklar arasında koordinat farkı var.</li>
+  <li><b>Kürtçe ad listeleri birbiriyle çelişebiliyor.</b> Örneğin bir listede Yeşilhisar'ın Kürtçe adı "Qancix", başka birinde "Kaş" olarak geçiyor. Bu çalışmada yalnızca birden fazla kaynakla uyumlu adlar kullanıldı.</li>
+  <li><b>Kroki 32 bulunamadı.</b> Kitaptaki haritanın basılı bir kopyası bulunursa, çizilen saha sınırı buradaki halkayla karşılaştırılabilir.</li>
+  <li><b>Belgenin dili resmidir.</b> "Eşkıyaya katılmış" nitelemesi ordunun 1930'daki değerlendirmesidir; köylerin halkının tek tek ne yaptığını göstermez.</li>
+</ul>
+
+<h2 id="kaynakca">Kaynakça</h2>
+<ul>
+  <li>Reşat Hallı, <i>Türkiye Cumhuriyetinde Ayaklanmalar (1924-1938)</i>, Genelkurmay Harp Tarihi Başkanlığı, Ankara 1972, s. 296 (<a href="https://www.kocgiribellek.com/wp-content/uploads/2024/05/Resat-Halli-Turkiye-Cumhuriyetinde-Ayaklanmalar-1924-1938.pdf">PDF</a>).</li>
+  <li>Ağrı İl Özel İdaresi, <i>2010 Yılı Faaliyet Raporu</i>, s. 45-46.</li>
+  <li><a href="https://nisanyanmap.com/?y=&amp;t=patnos&amp;u=1&amp;ua=0">Nişanyan Yer Adları, Patnos yerleşimleri</a> (1925 ve 1928 kayıtları, Kürtçe ad açıklamaları).</li>
+  <li>Türkçe Vikipedi köy maddeleri: <a href="https://tr.wikipedia.org/wiki/Yukar%C4%B1g%C3%B6%C3%A7mez,_Patnos">Yukarıgöçmez</a>, <a href="https://tr.wikipedia.org/wiki/Y%C3%BCnc%C3%BCler,_Patnos">Yüncüler</a>, <a href="https://tr.wikipedia.org/wiki/Hac%C4%B1lar,_Patnos">Hacılar</a>, <a href="https://tr.wikipedia.org/wiki/%C3%87ak%C4%B1rbey,_Patnos">Çakırbey</a>, <a href="https://tr.wikipedia.org/wiki/%C3%87avu%C5%9Fk%C3%B6y,_Patnos">Çavuşköy</a>.</li>
+  <li><a href="http://agirinavend.blogspot.com/2011/09/agr-ve-ilcelerine-bagl-butun-koylerin.html">Ağrı ve ilçelerine bağlı köylerin Kürtçe adları</a> (AGIRÎ-NAVEND, 2011).</li>
+  <li>Mapcarta konum verileri: <a href="https://mapcarta.com/12974104">Gökoğlu çevresi</a>, <a href="https://mapcarta.com/12989826">Baltacık</a>.</li>
+  <li><a href="https://en.wikipedia.org/wiki/Zilan_massacre">Zilan massacre</a>, İngilizce Vikipedi.</li>
+  <li>Yerel tanıklık: Kanîspî'nin Mozelan (Baltacık) yakınındaki konumu, aile bilgisiyle teyit edildi (Kasım 2026).</li>
+</ul>
+
+<h2>Sıradaki dosya: Malazgirt savaş alanı</h2>
+<p>1071 Malazgirt Meydan Muharebesi'nin tam yeri hâlâ kesin değil; 2020'den beri süren kazılar Örenşar, Gülkoru-Malazgirt ovası ve Afşin Mahallesi gibi birden çok noktada çalışıyor. Plan, birincil kaynaklardaki (Attaleiates, Bryennios, İbnü'l-Esir, Urfalı Mateos ve diğerleri) coğrafi ipuçlarını toplayıp kazı bulguları ve ova topoğrafyasıyla aynı haritada karşılaştırmak.</p>
+<p><a class="btn ghost" href="../index.html#dosyalar">Tüm araştırmalar</a></p>
+</div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span>Patnos Gizemleri · Tarihi coğrafya araştırmaları</span>
+  <span>Harita verileri: © OpenStreetMap katkıcıları, OpenTopoMap (CC-BY-SA)</span>
+</div></footer>
+
+<script src="../assets/vendor/leaflet/leaflet.js"></script>
+<script src="../assets/zeylan-veri.js"></script>
+<script>
+{
+const D=window.ZEYLAN,V=D.koyler,P=D.patnos;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ku=v=>v.ku||'—';
+const osm=v=>`https://www.openstreetmap.org/?mlat=${v.lat}&mlon=${v.lon}#map=14/${v.lat}/${v.lon}`;
+const tag=v=>`<span class="tag ${v.c}">${v.c==='k'?'Kesin':'Güçlü'}</span>`;
+const apx=v=>v.apx?' <span class="small">(yaklaşık konum)</span>':'';
+
+/* tablolar ve kanıtlar */
+document.querySelector('#tbl tbody').innerHTML=V.map(v=>`<tr class="sel" data-n="${v.n}" tabindex="0"><td class="num">${v.n}</td><td><b>${esc(v.tr)}</b>${apx(v)}</td><td class="old">${esc(v.old)}</td><td class="ku">${esc(ku(v))}</td><td>${tag(v)}</td></tr>`).join('');
+document.querySelector('#full tbody').innerHTML=V.map(v=>`<tr class="sel" data-n="${v.n}" tabindex="0"><td class="num">${v.n}</td><td class="old">${esc(v.old)}</td><td><b>${esc(v.tr)}</b>${v.bag?` <span class="small">(${esc(v.bag)})</span>`:''}</td><td class="ku">${esc(ku(v))}</td><td>${esc(v.yon)}</td><td>${tag(v)}</td><td><a href="${osm(v)}">OpenStreetMap</a></td></tr>`).join('');
+document.getElementById('ev').innerHTML=V.map(v=>`<div class="ev"><h3><span class="num">${v.n}</span>${esc(v.old)} = ${esc(v.tr)}${v.ku&&v.ku!==v.old?` <span class="ku" style="font-weight:400">(${esc(v.ku)})</span>`:''} ${tag(v)}</h3><p>${esc(v.kanit)}</p></div>`).join('');
+
+/* pafta görünümü (SVG) */
+const svg=document.getElementById('map');
+const S=28,X=l=>20+(l-42.70)*86.23*S,Y=l=>20+(39.33-l)*110.57*S;
+let g='';
+for(let lo=42.70;lo<=43.0001;lo+=0.05){const x=X(lo);g+=`<line x1="${x}" y1="0" x2="${x}" y2="630" stroke="var(--line)"/><text x="${x+4}" y="622" font-size="11" fill="var(--soft)">${lo.toFixed(2)}° D</text>`}
+for(let la=39.15;la<=39.3001;la+=0.05){const y=Y(la);g+=`<line x1="0" y1="${y}" x2="820" y2="${y}" stroke="var(--line)"/><text x="6" y="${y-4}" font-size="11" fill="var(--soft)">${la.toFixed(2)}° K</text>`}
+const ring=V.map(v=>`${X(v.lon).toFixed(1)},${Y(v.lat).toFixed(1)}`);
+g+=`<polygon points="${ring.join(' ')}" fill="var(--route)" fill-opacity=".06"/><polyline class="march" points="${ring.join(' ')} ${ring[0]}" fill="none" stroke="var(--route)" stroke-width="3" stroke-linejoin="round"/>`;
+const px=X(P.lon),py=Y(P.lat);
+g+=`<rect x="${px-9}" y="${py-9}" width="18" height="18" fill="var(--brown)" transform="rotate(45 ${px} ${py})"/><text x="${px}" y="${py+30}" text-anchor="middle" font-size="17" font-weight="800" fill="var(--brown)">Patnos</text><text x="${px}" y="${py+46}" text-anchor="middle" font-size="12" fill="var(--soft)">Kürtçe: Panos</text>`;
+for(const v of V){
+  const x=X(v.lon),y=Y(v.lat);let tx=x,ty=y,anc='middle';
+  if(v.lp==='t')ty=y-58;else if(v.lp==='b')ty=y+28;else if(v.lp==='r'){tx=x+16;anc='start';ty=y-14}else{tx=x-16;anc='end';ty=y-14}
+  const mk=v.c==='k'?`<circle class="m" cx="${x}" cy="${y}" r="8" fill="var(--ink)" stroke="var(--panel)" stroke-width="2"/>`:`<circle class="m" cx="${x}" cy="${y}" r="7.5" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>`;
+  const a=v.apx?`<circle cx="${x}" cy="${y}" r="14" fill="none" stroke="var(--soft)" stroke-dasharray="2 3"/>`:'';
+  const st='paint-order="stroke" stroke="var(--panel)" stroke-width="4"';
+  g+=`<g class="pt" data-n="${v.n}" tabindex="0" role="button" aria-label="${esc(v.n+'. '+v.tr+', 1930 adı '+v.old)}">${a}${mk}<text x="${x}" y="${y+4}" text-anchor="middle" font-size="10" font-weight="800" fill="${v.c==='k'?'var(--panel)':'var(--ink)'}">${v.n}</text><text x="${tx}" y="${ty}" text-anchor="${anc}" font-size="15" font-weight="800" fill="var(--ink)" ${st}>${esc(v.tr)}</text><text x="${tx}" y="${ty+16}" text-anchor="${anc}" font-size="13" font-style="italic" fill="var(--route)" ${st}>1930: ${esc(v.old)}</text><text x="${tx}" y="${ty+31}" text-anchor="${anc}" font-size="13" fill="var(--brown)" ${st}>${esc(v.ku?'Kürtçe: '+v.ku:'Kürtçe adı yok')}</text></g>`;
+}
+const sx=560,sy=590,km5=5*S;
+g+=`<rect x="${sx}" y="${sy}" width="${km5/2}" height="6" fill="var(--ink)"/><rect x="${sx+km5/2}" y="${sy}" width="${km5/2}" height="6" fill="none" stroke="var(--ink)"/><text x="${sx}" y="${sy-6}" font-size="12" fill="var(--ink)">0</text><text x="${sx+km5}" y="${sy-6}" font-size="12" text-anchor="end" fill="var(--ink)">5 km</text><g transform="translate(780 40)"><path d="M0 -22 L9 10 L0 4 L-9 10 Z" fill="var(--ink)"/><text y="28" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ink)">K</text></g>`;
+svg.insertAdjacentHTML('beforeend',g);
+
+/* arazi haritası (Leaflet) */
+const live=document.getElementById('live'),note=document.getElementById('mapnote');
+const marks={};let map=null;
+if(window.L){
+  map=L.map(live,{scrollWheelZoom:false}).setView([39.24,42.85],12);
+  const topo=L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'Harita: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> katkıcıları, SRTM | Stil: © <a href="https://opentopomap.org">OpenTopoMap</a> (CC-BY-SA)'});
+  const street=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> katkıcıları'});
+  topo.addTo(map);
+  L.control.layers({'Arazi':topo,'Sokak':street},null,{position:'topright'}).addTo(map);
+  L.control.scale({imperial:false}).addTo(map);
+  const pts=V.map(v=>[v.lat,v.lon]);
+  L.polygon(pts,{color:getComputedStyle(document.body).getPropertyValue('--route').trim()||'#c8106f',weight:3,dashArray:'8 6',fillOpacity:.07}).addTo(map);
+  L.marker([P.lat,P.lon],{icon:L.divIcon({className:'',html:'<svg width="22" height="22" viewBox="0 0 22 22"><rect x="5" y="5" width="12" height="12" fill="#a8551b" stroke="#fff" stroke-width="2" transform="rotate(45 11 11)"/></svg>',iconSize:[22,22],iconAnchor:[11,11]})}).addTo(map).bindTooltip('Patnos (Panos)',{permanent:true,direction:'right',offset:[10,0]});
+  for(const v of V){
+    if(v.apx)L.circle([v.lat,v.lon],{radius:500,color:'#56656d',weight:1.5,dashArray:'3 4',fill:false}).addTo(map);
+    const m=L.marker([v.lat,v.lon],{icon:L.divIcon({className:'',html:`<div class="pin ${v.c}" data-pin="${v.n}">${v.n}</div>`,iconSize:[26,26],iconAnchor:[13,13]}),title:v.tr}).addTo(map);
+    m.bindPopup(`<div class="pop"><b>${v.n}. ${esc(v.tr)}</b><br><i>1930: ${esc(v.old)}</i><br><span class="ku">Kürtçe: ${esc(ku(v))}</span><br>${esc(v.yon)} · ${v.c==='k'?'Kesin':'Güçlü'}${v.apx?' · yaklaşık konum':''}</div>`);
+    m.on('click',()=>sel(v.n,true));
+    marks[v.n]=m;
+  }
+  map.fitBounds(L.latLngBounds(pts).pad(.12));
+  let ok=0,bad=0;
+  topo.on('tileload',()=>{ok++});
+  topo.on('tileerror',()=>{bad++;if(!ok&&bad===4){show('svg');note.textContent='Arazi haritası şu an yüklenemedi; pafta görünümü gösteriliyor.'}});
+}else{
+  live.hidden=true;
+}
+
+/* görünüm düğmeleri */
+const bL=document.getElementById('b-live'),bS=document.getElementById('b-svg');
+function show(w){
+  const isL=w==='live'&&map;
+  live.toggleAttribute('hidden',!isL);svg.toggleAttribute('hidden',!!isL);
+  bL.setAttribute('aria-pressed',isL?'true':'false');bS.setAttribute('aria-pressed',isL?'false':'true');
+  if(isL)setTimeout(()=>map.invalidateSize(),0);
+}
+bL.addEventListener('click',()=>show('live'));
+bS.addEventListener('click',()=>show('svg'));
+if(!map){show('svg');bL.disabled=true;note.textContent='Arazi haritası yüklenemedi; pafta görünümü gösteriliyor.'}
+
+/* seçim: harita noktası, tablo satırı ve işaretçi birlikte */
+function sel(n,fromMap){
+  n=String(n);
+  document.querySelectorAll('.pt,.sel').forEach(e=>e.classList.toggle('on',e.dataset.n===n));
+  document.querySelectorAll('[data-pin]').forEach(e=>e.classList.toggle('on',e.dataset.pin===n));
+  if(map&&!live.hasAttribute("hidden")&&!fromMap&&marks[n]){marks[n].openPopup();map.panTo(marks[n].getLatLng())}
+}
+document.querySelectorAll('.pt,.sel').forEach(e=>{
+  e.addEventListener('click',ev=>{if(ev.target.closest('a'))return;sel(e.dataset.n);if(e.closest('#full'))document.getElementById('harita').scrollIntoView({behavior:'smooth'})});
+  e.addEventListener('keydown',k=>{if(k.key==='Enter'||k.key===' '){k.preventDefault();sel(e.dataset.n)}});
+});
+}
+</script>
+</body>
+</html>
